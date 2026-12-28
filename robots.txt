@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shivam-dubey-passport-consultancy.onrender.com/sitemap.xml
